@@ -1,0 +1,22 @@
+[package]
+name = "cutvideo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1", features = ["native-file-dialog"] }
+serde_json = "1"
+sha2 = "0.11"
+ureq = { version = "3.5.2", features = ["platform-verifier"] }
+
+# Cargo does not inherit patches from a git dependency (see Rune's README).
+[patch.crates-io]
+winit = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
+accesskit_windows = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
+accesskit_macos = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
+accesskit_atspi_common = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
+accesskit_unix = { git = "https://github.com/anomalyco/rune", rev = "393e042ca57851bdc78b1dcae5936099585c6ab1" }
